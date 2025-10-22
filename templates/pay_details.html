@@ -1,0 +1,28 @@
+{% extends "farmerindex.html" %}
+{% block body %}
+<body>
+<form id="form1" name="form1" method="post" action="add_crop#about">
+  <table border="2" class="table table-hover table-striped">
+    <tr>
+      <th>#</th>
+      <th>Amount</th>
+      <th>Date</th>
+    </tr>
+
+    {% for i in val %}
+
+    <tr>
+      <td>{{loop.index}}</td>
+      <td>{{i['amount']}}</td>
+      <td>{{i['date']}}</td>
+    </tr>
+
+    {% endfor %}
+
+    <!--<tr align="center">-->
+      <!--<td colspan="4"><input type="submit" name="Add" id="Add" value="Add" /></td>-->
+    <!--</tr>-->
+  </table>
+</form>
+</body>
+{% endblock %}

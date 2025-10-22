@@ -1,0 +1,30 @@
+{% extends "adminindex.html" %}
+{% block body %}
+<body>
+<form id="form1" name="form1" method="post" action="add_crop#about">
+  <table border="2" class="table table-hover table-striped">
+    <tr>
+      <th>#</th>
+      <th>Crop name</th>
+      <th>Item</th>
+      <th></th>
+    </tr>
+
+    {% for i in val %}
+
+    <tr>
+      <td>{{loop.index}}</td>
+      <td>{{i['cropname']}}</td>
+      <td>{{i['item']}}</td>
+      <td><a href="delete_crop?id={{i['cropid']}}">Delete</a> </td>
+    </tr>
+
+    {% endfor %}
+
+    <tr align="center">
+      <td colspan="4"><input type="submit" name="Add" id="Add" value="Add" /></td>
+    </tr>
+  </table>
+</form>
+</body>
+{% endblock %}

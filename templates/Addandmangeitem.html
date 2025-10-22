@@ -1,0 +1,35 @@
+{% extends "farmerindex.html" %}
+{% block body %}
+
+<body>
+<form id="form1" name="form1" method="post" action="add_item">
+  <table width="845" border="2" class="table table-hover table-striped">
+    <tr>
+      <th>#</th>
+      <th>Item</th>
+      <th>Image</th>
+      <th>Price</th>
+      <th>Detailes</th>
+      <th></th>
+    </tr>
+
+    {% for i in val %}
+
+    <tr>
+      <td>{{loop.index}}</td>
+      <td>{{i['item']}}</td>
+      <td><img src="../static/uploads/{{i['image']}}" alt="{{i['image']}}" width="150px" height="150px">{{i['image']}}</td>
+      <td>{{i['price']}}</td>
+      <th>{{i['details']}}</th>
+      <th><a href="delete_item?id={{i['i_id']}}">Delete</a> </th>
+    </tr>
+
+    {% endfor %}
+
+    <tr>
+      <td height="48" colspan="5"><center><input type="submit" name="add" id="add" value="Add" /></center></td>
+    </tr>
+  </table>
+</form>
+</body>
+{% endblock %}

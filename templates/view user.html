@@ -1,0 +1,32 @@
+{% extends "adminindex.html" %}
+{% block body %}
+
+<body>
+<form id="form1" name="form1" method="post" action="">
+  <table width="833" border="2" class="table table-hover table-striped">
+    <tr>
+      <th width="47" scope="col">#</th>
+      <th width="212" scope="col">Name</th>
+      <th width="185" scope="col">Address</th>
+      <th width="168" scope="col">Phone</th>
+      <th width="185" scope="col">Email</th>
+    </tr>
+
+    {% for i in val %}
+
+    <tr>
+      <td height="156">{{loop.index}}</td>
+      <td>{{i['firstname']}} {{i['lastname']}}</td>
+      <td>{{i['place']}} <br> {{i['post']}} <br> {{i['pin']}} </td>
+      <td>{{i['phone']}}</td>
+      <td>{{i['email']}}</td>
+    </tr>
+
+    {% endfor %}
+
+  </table>
+  
+</form>
+</body>
+<!--</html>-->
+{% endblock %}

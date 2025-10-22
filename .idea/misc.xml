@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_custom3.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_custom4.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_custom_status.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_details.xml" value="0.25885416666666666" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_feedback.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_login.xml" value="0.25885416666666666" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_main.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_payment.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_rating.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_search_item.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_send_complaint_and_view_reply.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_user_home.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_user_register.xml" value="0.27291666666666664" />
+        <entry key="..\:/amil/New project from dec/devagiri/Agrcltr_prctc/app/src/main/res/layout/activity_view_status.xml" value="0.27291666666666664" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

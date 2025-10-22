@@ -1,0 +1,45 @@
+{% extends "farmerindex.html" %}
+{% block body %}
+
+<body>
+<form id="form1" name="form1" method="post" action="">
+  <table width="500" border="2" class="table table-hover table-striped">
+    <tr>
+      <th width="60" scope="col">#</th>
+      <th width="219" scope="col">Name</th>
+      <th width="219" scope="col">Feedback</th>
+      <th colspan="2" scope="col">Date</th>
+    </tr>
+
+    {% for i in val %}
+
+    <tr>
+      <td>{{loop.index}}</td>
+      <td>{{i['firstname']}} {{i['lastname']}}</td>
+      <td>{{i['feedback']}}</td>
+      <td>{{i['date']}}</td>
+
+    </tr>
+
+    {% endfor %}
+
+      <!--<table width="500" border="2">-->
+        <!---->
+        <!---->
+        <!--<tr>-->
+          <!--<th scope="col">#</th>-->
+          <!--<th scope="col">Rating</th>-->
+          <!--<th scope="col">Date</th>-->
+        <!--</tr>-->
+        <!--<tr>-->
+          <!--<td>&nbsp;</td>-->
+          <!--<td>&nbsp;</td>-->
+          <!--<td>&nbsp;</td>-->
+        <!--</tr>-->
+
+
+      <!--</table> -->
+  </table>
+</form>
+</body>
+{% endblock %}

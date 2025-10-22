@@ -1,0 +1,45 @@
+{% extends 'farmerindex.html' %}
+{% block body %}
+<form id="form1" name="form1" method="post" action="/pediction1">
+  <table width="500" border="1" class="table">
+    <tr>
+      <td>Nitrogen (N)<br /></td>
+      <td><input type="text" name="textfield" class="form-control"  required/></td>
+    </tr>
+    <tr>
+      <td> Phosphorus (P)</td>
+      <td><input type="text" name="textfield2"  class="form-control"  required/></td>
+    </tr>
+    <tr>
+      <td>Potassium (K)</td>
+      <td><input type="text" name="textfield3"  class="form-control"  required/></td>
+    </tr>
+    <!--<tr>-->
+      <!--<td>Temperature</td>-->
+      <!--<td><input type="text" name="textfield4"  class="form-control"  required/></td>-->
+    <!--</tr>-->
+    <!--<tr>-->
+      <!--<td>Humidity</td>-->
+      <!--<td><input type="text" name="textfield5"  class="form-control"  required/></td>-->
+    <!--</tr>-->
+    <tr>
+      <td>PH</td>
+      <td><input type="text" name="textfield6"  class="form-control"  required/></td>
+    </tr>
+
+    <tr>
+      <td>rainfall</td>
+      <td><input type="text" name="rainfall"  class="form-control"  required/></td>
+    </tr>
+    <tr>
+      <td>Place</td>
+      <td><input type="text" name="textfield7"  class="form-control"  required/></td>
+    </tr>
+    <tr>
+      <td colspan="2"><div align="center">
+        <input type="submit" name="Submit" value="Predict" class="btn btn-primary"/>
+      </div></td>
+    </tr>
+  </table>
+</form>
+{% endblock %}

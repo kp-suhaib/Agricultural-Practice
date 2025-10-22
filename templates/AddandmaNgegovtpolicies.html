@@ -1,0 +1,35 @@
+{% extends "adminindex.html" %}
+{% block body %}
+<body>
+<form id="form1" name="form1" method="post" action="add_and_manage_govt_policies2#about">
+  <table border="1" class="table table-hover table-striped">
+    <tr>
+      <th>#</th>
+      <th>Policy</th>
+      <th>Detailes</th>
+      <th>date</th>
+      <th></th>
+    </tr>
+
+    {% for i in val %}
+
+    <tr>
+      <td>{{loop.index}}</td>
+      <td>{{i['Policies']}}</td>
+      <td>{{i['Details']}}</td>
+      <td>{{i['Date']}}</td>
+      <td>
+        <a href="edit_govt_policy?id={{i['p_id']}}#about">Edit</a> <br> <br/>
+        <a href="delete_policy?id={{i['p_id']}}">Delete</a>
+      </td>
+    </tr>
+
+    {% endfor %}
+
+    <tr>
+      <td colspan="5"><center><input type="submit" name="add" id="add" value="Add" /></center></td>
+    </tr>
+  </table>
+</form>
+</body>
+{% endblock %}

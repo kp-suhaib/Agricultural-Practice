@@ -1,0 +1,41 @@
+{% extends "adminindex.html" %}
+{% block body %}
+<body>
+<form id="form1" name="form1" method="post" action="search_complaint#about">
+  <table width="500" border="2" class="table table-hover table-striped">
+
+    <tr><td>Type:</td>
+      <td> <select name="select">
+        <option {% if type == "User" %} selected {% endif %} >User</option>
+        <option {% if type == "Farmer" %} selected {% endif %} >Farmer</option>
+      </select></td>
+      <td colspan="3"><input type="submit" value="Search"/></td>
+
+    </tr>
+
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Name</th>
+      <th scope="col">Complaint</th>
+      <th scope="col">Date</th>
+      <th scope="col"></th>
+    </tr>
+
+    {% for i in val %}
+
+    <tr>
+      <td>{{loop.index}}</td>
+      <td>{{i['firstname']}} {{i['lastname']}}</td>
+      <td>{{i['complaint']}}</td>
+      <td>{{i['date']}}</td>
+      <td>
+        <a href="reply?id={{i['comid']}}#about">Reply</a>
+     </td>
+    </tr>
+
+    {% endfor %}
+
+  </table>
+</form>
+</body>
+{% endblock %}

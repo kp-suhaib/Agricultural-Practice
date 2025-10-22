@@ -1,0 +1,41 @@
+{% extends "adminindex.html" %}
+{% block body %}
+
+<body>
+<table width="819" border="2" class="table table-hover table-striped">
+  <tr>
+    <th>#</th>
+    <th>Name</th>
+    <th>Address</th>
+    <th>Phone</th>
+    <th>Email</th>
+    <th></th>
+  </tr>
+
+  {% for i in val %}
+  <tr>
+    <td>{{loop.index}}</td>
+    <td>{{i['firstname']}} {{i['lastname']}}</td>
+    <td>{{i['place']}} {{i['pin']}} {{i['post']}}</td>
+    <td>{{i['phone']}}</td>
+    <td>{{i['email']}}</td>
+    <td>
+
+      {% if i['type'] == "farmer" %}Accepted
+
+      {% elif i['type'] == "rejected" %}Rejected
+
+      {% else %}
+
+      <a href="accept_farmer?id={{i['l_id']}}">accept</a><br>
+    <a href="reject_farmer?id={{i['l_id']}}">reject</a>
+
+    {% endif %}
+</td>
+  </tr>
+  {% endfor %}
+
+
+</table>
+</body>
+{% endblock %}

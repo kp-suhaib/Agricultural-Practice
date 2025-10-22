@@ -1,0 +1,46 @@
+{% extends "farmerindex.html" %}
+{% block body %}
+
+
+<body>
+<form id="form1" name="form1" method="post" action="">
+  <table width="500" border="2" class="table table-hover table-striped">
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Name</th>
+      <th scope="col">Item</th>
+      <th scope="col">Date</th>
+      <th scope="col">Quantity</th>
+      <th></th>
+    </tr>
+
+    {% for i in val %}
+
+    <tr>
+      <td>{{loop.index}}</td>
+      <td>{{i['firstname']}} {{i['lastname']}}</td>
+      <td>{{i['item']}}</td>
+      <td>{{i['date']}}</td>
+      <td>{{i['qty']}}</td>
+
+      <td>
+
+        {% if i['status'] == "accept" %} <b class="text-primary">Accepted</b>
+        {% elif i['status'] == "payed" %} <b class="text-success"> Amount Payed </b> <br> <br>
+        <a href="pay_details?id={{i['r_id']}}#about" class="text-primary">View payment details</a>
+
+        {% elif i['status'] == "reject" %}<b class="text-danger">Rejected</b>
+        {% else %}
+        <a href="accept_req?id={{i['r_id']}}" class="text-success"> Accept</a>
+        <br><br>
+        <a href="reject_req?id={{i['r_id']}}">Reject</a>
+{% endif %}
+      </td>
+    </tr>
+
+    {% endfor %}
+
+  </table>
+</form>
+</body>
+{% endblock %}
